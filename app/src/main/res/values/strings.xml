@@ -1,0 +1,73 @@
+<resources>
+    <!-- Nama aplikasi -->
+    <string name="app_name">TernakKU</string>
+
+    <!-- Halaman login -->
+    <string name="login">Login</string>
+    <string name="deskripsi_login">Masuk untuk mengelola katalog hewan ternak</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="btn_login">Masuk</string>
+
+    <!-- Pesan error login -->
+    <string name="login_gagal">Login gagal, periksa email dan password</string>
+    <string name="server_tidak_terhubung">Tidak dapat terhubung ke server</string>
+    <string name="terjadi_kesalahan">Terjadi kesalahan, silakan coba lagi</string>
+
+    <!-- Halaman registrasi -->
+    <string name="register">Registrasi</string>
+    <string name="deskripsi_register">Buat akun untuk mengelola katalog hewan ternak</string>
+    <string name="username">Username</string>
+    <string name="btn_register">Daftar</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Masuk</string>
+    <string name="register_gagal">Registrasi gagal, periksa kembali data</string>
+
+    <!-- Judul halaman -->
+    <string name="entry_hewan">Tambah Hewan</string>
+    <string name="detail_hewan">Detail Hewan</string>
+    <string name="edit_hewan">Edit Hewan</string>
+    <string name="back">Kembali</string>
+
+    <!-- Halaman home -->
+    <string name="cari_hewan">Cari nama atau jenis hewan</string>
+    <string name="deskripsi_no_item">Data hewan tidak ditemukan. Tap + untuk menambah data</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="loading">Loading..</string>
+
+    <!-- Label form -->
+    <string name="nama">Nama Hewan*</string>
+    <string name="jenis">Jenis Hewan*</string>
+    <string name="tanggal_lahir">Tanggal Lahir*</string>
+    <string name="harga">Harga (Rp)*</string>
+    <string name="status">Status*</string>
+    <string name="required_field">* wajib diisi</string>
+    <string name="hanya_huruf">Hanya boleh berisi huruf dan spasi</string>
+    <string name="status_terkunci">Hewan yang sudah terjual tidak dapat diubah menjadi tersedia</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="ok">OK</string>
+    <string name="batal">Batal</string>
+
+    <!-- Label halaman detail -->
+    <string name="nama1">Nama Hewan :</string>
+    <string name="jenis1">Jenis Hewan :</string>
+    <string name="tanggal_lahir1">Tanggal Lahir :</string>
+    <string name="harga1">Harga :</string>
+    <string name="status1">Status :</string>
+    <string name="tanpa_data">-</string>
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+
+    <!-- Dialog hapus -->
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="attention">Perhatian !</string>
+    <string name="tanya">Apakah yakin akan menghapus data hewan ini ?</string>
+
+    <!-- Format harga dan tanggal -->
+    <string name="format_harga">Rp %1$s</string>
+    <string name="locale_harga" translatable="false">id-ID</string>
+    <string name="format_tanggal" translatable="false">yyyy-MM-dd</string>
+    <string name="zona_waktu" translatable="false">UTC</string>
+</resources>
